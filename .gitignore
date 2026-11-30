@@ -1,0 +1,29 @@
+# ビルドで作られるもの
+*.exe
+*.pdb
+
+# 利用者ごとの設定・マクロ・書式ファイル
+YuuriEditor.settings.txt
+YuuriEditor.macros.vb
+*.fmt
+
+# 動作確認の出力
+shot.png*
+shot-test.xlsx
+*.yuuri-tmp
+
+# OS / エディタ
+Thumbs.db
+desktop.ini
+.vscode/
+.claude/
+
+# 配布用 zip
+dist/
+
+# ローカルのバックアップ
+バックアップ/
+
+# データベースの書き込み前のコピー
+*.db.bak
+*.sqlite.bak
