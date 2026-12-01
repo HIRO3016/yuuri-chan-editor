@@ -53,6 +53,8 @@ Download `YuuriChanEditor.zip` from [Releases](../../releases), extract it and d
 
 If Windows shows "Windows protected your PC" the first time, choose "More info" → "Run anyway" (this appears for unsigned software made by individuals).
 
+Questions, bug reports and requests are welcome in [Issues](../../issues) (replies may take a while).
+
 ## Language
 
 The interface follows the Windows display language (Japanese on Japanese Windows, English otherwise). To switch, choose **View → 言語 / Language** and restart the app.
